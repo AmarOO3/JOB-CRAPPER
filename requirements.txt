@@ -1,0 +1,14 @@
+google-genai
+groq
+playwright
+python-dotenv
+requests
+httpx
+python-docx
+beautifulsoup4
+lxml
+pydantic
+schedule
+streamlit
+pandas
+pdfplumber

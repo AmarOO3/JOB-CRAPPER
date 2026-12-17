@@ -1,0 +1,55 @@
+{
+  "name": "",
+  "title": "",
+  "location": "",
+  "email": "",
+  "phone": "",
+  "linkedin": "",
+  "github": "",
+  "portfolio": "",
+  "summary": "",
+  "skills": {
+    "frontend": [],
+    "backend": [],
+    "ai_ml": [],
+    "automation": [],
+    "databases": [],
+    "tools": []
+  },
+  "projects": [
+    {
+      "name": "",
+      "type": "",
+      "description": "",
+      "bullets": [],
+      "tech": [],
+      "link": ""
+    }
+  ],
+  "experience": [
+    {
+      "company": "",
+      "role": "",
+      "type": "",
+      "description": "",
+      "bullets": []
+    }
+  ],
+  "education": [
+    {
+      "degree": "",
+      "institution": "",
+      "location": "",
+      "year": ""
+    }
+  ],
+  "target_roles": [],
+  "preferred_stack_keywords": [],
+  "job_preferences": {
+    "locations": [],
+    "company_types": [],
+    "avoid": [],
+    "min_score_to_apply": 70,
+    "max_applications_per_day": 10
+  }
+}

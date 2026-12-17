@@ -1,0 +1,12 @@
+config.json
+.env
+resume.json
+resume_parsed_draft.json
+jobs.db
+outputs/
+logs/
+venv/
+__pycache__/
+*.bak
+*.plist
+.DS_Store

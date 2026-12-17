@@ -1,0 +1,39 @@
+{
+  "_instructions": "Copy this file to config.json and fill in your own details. Never commit config.json.",
+
+  "profile": {
+    "name": "",
+    "email": "",
+    "phone": "",
+    "location": ""
+  },
+
+  "notifications": {
+    "gmail": "",
+    "gmail_app_password": "",
+    "whatsapp_phone": "",
+    "whatsapp_apikey": ""
+  },
+
+  "job_search": {
+    "keywords": [
+      "EXAMPLE: Python developer fresher India",
+      "EXAMPLE: React developer 0-2 years India"
+    ],
+    "locations": ["India", "Remote"],
+    "candidate_experience": "fresher / entry level (0-2 years)",
+    "linkedin_location": "India",
+    "linkedin_experience_levels": "1,2",
+    "min_score": 60,
+    "max_applications_per_day": 15,
+    "avoid_companies": [],
+    "avoid_keywords": [
+      "5+ years", "6+ years", "7+ years", "8+ years", "10+ years",
+      "Senior ", "Sr. ", "Lead ", "Principal ", "Staff ", "Head of",
+      "Manager", "Director", "Architect", "VP ", "CTO"
+    ]
+  },
+
+  "gemini_api_key": "",
+  "groq_api_key": ""
+}
